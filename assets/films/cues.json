@@ -1,0 +1,786 @@
+{
+ "tikka": {
+  "cues": [
+   [
+    0.0,
+    "Smoky Paneer Tikka"
+   ],
+   [
+    3.277,
+    "Whisk yogurt with ginger, garlic and half the lemon juice."
+   ],
+   [
+    7.567,
+    "Stir in smoked paprika, cumin and salt."
+   ],
+   [
+    11.82,
+    "Cut paneer, bell pepper and onion into large chunks."
+   ],
+   [
+    16.226,
+    "Coat gently in the yogurt marinade."
+   ],
+   [
+    19.341,
+    "Refrigerate for 10 minutes while the oven heats to 220°C."
+   ],
+   [
+    24.827,
+    "Line a baking tray with parchment."
+   ],
+   [
+    27.733,
+    "Space the pieces apart so they roast instead of steaming."
+   ],
+   [
+    31.419,
+    "Bake for 12 to 15 minutes, turning halfway."
+   ],
+   [
+    35.44,
+    "Take the tray out when the edges are golden."
+   ],
+   [
+    38.418,
+    "Finish with fresh coriander and the remaining lemon juice."
+   ]
+  ],
+  "length": 43.785
+ },
+ "chicken": {
+  "cues": [
+   [
+    0.0,
+    "Tandoori Chicken"
+   ],
+   [
+    2.801,
+    "Whisk yogurt, lemon, ginger and garlic together."
+   ],
+   [
+    6.8,
+    "Mix in the ground spices and salt."
+   ],
+   [
+    10.078,
+    "Score the thickest parts of the skinless chicken legs."
+   ],
+   [
+    13.532,
+    "Rub the marinade into the cuts."
+   ],
+   [
+    16.334,
+    "Cover and refrigerate for 20 minutes."
+   ],
+   [
+    19.265,
+    "Heat the oven to 220°C and line a tray with foil."
+   ],
+   [
+    24.703,
+    "Lay the chicken on a rack over the tray."
+   ],
+   [
+    27.17,
+    "Roast for 30 to 35 minutes, turning once."
+   ],
+   [
+    31.47,
+    "Check for 74°C in the thickest part, away from bone."
+   ],
+   [
+    36.793,
+    "Rest for 5 minutes before serving."
+   ]
+  ],
+  "length": 40.476
+ },
+ "rice": {
+  "cues": [
+   [
+    0.0,
+    "Vegetable Biryani"
+   ],
+   [
+    3.068,
+    "Rinse the rice and soak it for 10 minutes."
+   ],
+   [
+    6.022,
+    "Drain, then boil in fresh water for 5 minutes and drain again."
+   ],
+   [
+    11.367,
+    "Soften the sliced onion in a splash of water for 4 minutes."
+   ],
+   [
+    15.947,
+    "Add ginger, garlic and the ground spices."
+   ],
+   [
+    19.945,
+    "Stir in diced carrots, peas and salt."
+   ],
+   [
+    23.863,
+    "Cover with a little water and cook for 5 minutes."
+   ],
+   [
+    27.849,
+    "Layer the rice over the vegetables and sprinkle with mint."
+   ],
+   [
+    31.454,
+    "Pour saffron soaked in warm water over the rice."
+   ],
+   [
+    35.568,
+    "Cover tightly and steam on low for 12 minutes."
+   ],
+   [
+    39.115,
+    "Rest for 5 minutes, then fluff with a fork."
+   ]
+  ],
+  "length": 43.855
+ },
+ "bowl": {
+  "cues": [
+   [
+    0.0,
+    "Rainbow Chickpea Bowl"
+   ],
+   [
+    2.952,
+    "Peel and dice the sweet potato into small cubes."
+   ],
+   [
+    6.777,
+    "Steam for 10 minutes until tender, then cool."
+   ],
+   [
+    10.415,
+    "Rinse and drain the cooked chickpeas."
+   ],
+   [
+    13.137,
+    "Wash the lettuce, cucumber, tomatoes and cabbage."
+   ],
+   [
+    17.925,
+    "Chop the vegetables and tear the lettuce."
+   ],
+   [
+    21.379,
+    "Slice the avocado just before serving."
+   ],
+   [
+    24.796,
+    "Whisk lemon juice, cumin, salt and a splash of water."
+   ],
+   [
+    29.445,
+    "Mash in a few chickpeas to thicken the dressing."
+   ],
+   [
+    32.712,
+    "Arrange the vegetables, avocado and chickpeas in bowls."
+   ],
+   [
+    37.071,
+    "Drizzle with the dressing and toss to serve."
+   ]
+  ],
+  "length": 40.999
+ },
+ "fish": {
+  "cues": [
+   [
+    0.0,
+    "Bengali Mustard Fish"
+   ],
+   [
+    3.405,
+    "Mix mustard powder and turmeric with warm water."
+   ],
+   [
+    6.812,
+    "Rest for 5 minutes to mellow the mustard."
+   ],
+   [
+    10.264,
+    "Pat the fish dry and season it with salt."
+   ],
+   [
+    13.637,
+    "Slice the tomato and slit the green chili."
+   ],
+   [
+    17.437,
+    "Soften the tomato in a splash of water for 4 minutes."
+   ],
+   [
+    21.611,
+    "Add the mustard mixture, chili and remaining water."
+   ],
+   [
+    25.818,
+    "Nestle the fish in the sauce in a single layer."
+   ],
+   [
+    29.097,
+    "Cover and simmer gently for 8 to 10 minutes."
+   ],
+   [
+    33.072,
+    "Check that the center of the fish reaches 63°C."
+   ],
+   [
+    37.57,
+    "Top with coriander and lemon before serving."
+   ]
+  ],
+  "length": 41.812
+ },
+ "chana": {
+  "cues": [
+   [
+    0.0,
+    "Chana Masala"
+   ],
+   [
+    2.708,
+    "Drain and rinse the cooked chickpeas."
+   ],
+   [
+    5.558,
+    "Finely chop the onion and tomato."
+   ],
+   [
+    8.766,
+    "Toast cumin seeds in a dry pan for 30 seconds."
+   ],
+   [
+    12.743,
+    "Add onion and a splash of water, then cook for 4 minutes."
+   ],
+   [
+    17.727,
+    "Stir in ginger, garlic, tomato, ground spices and salt."
+   ],
+   [
+    22.969,
+    "Cover for 5 minutes, then crush the softened tomato."
+   ],
+   [
+    27.466,
+    "Add the chickpeas and remaining water."
+   ],
+   [
+    29.98,
+    "Simmer for 10 minutes, mashing a few chickpeas to thicken."
+   ],
+   [
+    34.082,
+    "Turn off the heat once the sauce clings to the chickpeas."
+   ],
+   [
+    37.803,
+    "Add lemon juice and coriander."
+   ]
+  ],
+  "length": 41.626
+ },
+ "masala": {
+  "cues": [
+   [
+    0.0,
+    "Homestyle Chicken Curry"
+   ],
+   [
+    3.265,
+    "Cut the chicken into bite-sized pieces."
+   ],
+   [
+    6.197,
+    "On a clean board, chop the onion and tomatoes."
+   ],
+   [
+    10.729,
+    "Cook the onion in a splash of water for 5 minutes."
+   ],
+   [
+    14.693,
+    "Stir in ginger, garlic and the ground spices."
+   ],
+   [
+    19.097,
+    "Add tomatoes and salt, then cover for 6 minutes."
+   ],
+   [
+    23.074,
+    "Mash the softened tomatoes into a sauce."
+   ],
+   [
+    26.688,
+    "Stir in the chicken and remaining water."
+   ],
+   [
+    29.701,
+    "Cover and simmer for 12 to 15 minutes, stirring often."
+   ],
+   [
+    34.581,
+    "Check that the largest piece reaches 74°C inside."
+   ],
+   [
+    40.125,
+    "Take off the heat and scatter mint leaves on top."
+   ]
+  ],
+  "length": 44.354
+ },
+ "palak": {
+  "cues": [
+   [
+    0.0,
+    "Palak Paneer"
+   ],
+   [
+    2.731,
+    "Wash the spinach and steam it for 2 minutes."
+   ],
+   [
+    5.941,
+    "Cool and blend with a splash of water."
+   ],
+   [
+    9.138,
+    "Soften chopped onion in a little water for 4 minutes."
+   ],
+   [
+    13.242,
+    "Stir in ginger, garlic and the spices."
+   ],
+   [
+    17.17,
+    "Add chopped tomato and salt."
+   ],
+   [
+    20.136,
+    "Cover for 4 minutes, then mash the tomato until smooth."
+   ],
+   [
+    25.156,
+    "Stir in the spinach purée and cubed paneer."
+   ],
+   [
+    28.633,
+    "Simmer gently for 3 minutes, without boiling."
+   ],
+   [
+    32.48,
+    "Crush dried fenugreek leaves between your palms."
+   ],
+   [
+    36.096,
+    "Sprinkle over the curry and serve warm."
+   ]
+  ],
+  "length": 40.442
+ },
+ "idli": {
+  "cues": [
+   [
+    0.0,
+    "Steamed Rava Idli"
+   ],
+   [
+    3.567,
+    "Dry roast the semolina for 4 minutes over low heat."
+   ],
+   [
+    7.509,
+    "Stir continuously and stop before it browns."
+   ],
+   [
+    11.46,
+    "Let it cool, then mix with yogurt, salt and water."
+   ],
+   [
+    15.831,
+    "Rest the batter for 15 minutes."
+   ],
+   [
+    18.9,
+    "Bring water to a boil in the steamer."
+   ],
+   [
+    21.936,
+    "Line small molds with damp muslin or use silicone cups."
+   ],
+   [
+    27.188,
+    "Stir baking soda and lemon juice into the batter."
+   ],
+   [
+    30.943,
+    "Immediately fill the molds three quarters full."
+   ],
+   [
+    34.662,
+    "Steam, covered, for 12 minutes until a skewer comes out clean."
+   ],
+   [
+    38.917,
+    "Rest for 2 minutes before lifting out the cakes."
+   ]
+  ],
+  "length": 43.147
+ },
+ "eggs": {
+  "cues": [
+   [
+    0.0,
+    "Bengali Egg Curry"
+   ],
+   [
+    3.103,
+    "Cover the eggs with water and bring to a boil."
+   ],
+   [
+    6.487,
+    "Simmer for 10 minutes, then cool and peel."
+   ],
+   [
+    10.113,
+    "Finely chop the onion and tomatoes."
+   ],
+   [
+    13.242,
+    "Cook the onion in a splash of water for 4 minutes."
+   ],
+   [
+    17.611,
+    "Stir in ginger, garlic, tomatoes, spices and salt."
+   ],
+   [
+    22.203,
+    "Cover and cook for 6 minutes until soft."
+   ],
+   [
+    25.957,
+    "Mash the tomatoes, then pour in the remaining water."
+   ],
+   [
+    29.98,
+    "Simmer for 3 minutes to thicken the gravy."
+   ],
+   [
+    33.211,
+    "Score the peeled eggs and roll them gently in the gravy."
+   ],
+   [
+    37.002,
+    "Simmer for 3 minutes and finish with coriander."
+   ]
+  ],
+  "length": 41.765
+ },
+ "oats": {
+  "cues": [
+   [
+    0.0,
+    "Berry Almond Oats"
+   ],
+   [
+    3.114,
+    "Rinse the berries gently under cool water."
+   ],
+   [
+    6.069,
+    "Set a few aside for the topping."
+   ],
+   [
+    8.906,
+    "Put the rolled oats and milk in a saucepan."
+   ],
+   [
+    11.93,
+    "Warm over medium heat until small bubbles form."
+   ],
+   [
+    16.218,
+    "Lower the heat and add cinnamon."
+   ],
+   [
+    18.778,
+    "Stir for 5 minutes until the oats are creamy."
+   ],
+   [
+    22.509,
+    "Mash the berries lightly with a fork."
+   ],
+   [
+    25.092,
+    "Fold them through the oats off the heat."
+   ],
+   [
+    28.172,
+    "Let the oats stand for a minute to thicken."
+   ],
+   [
+    31.324,
+    "Top with sliced almonds and the reserved berries."
+   ]
+  ],
+  "length": 35.972
+ },
+ "salmon": {
+  "cues": [
+   [
+    0.0,
+    "Lemon Herb Salmon"
+   ],
+   [
+    2.859,
+    "Heat the oven to 200°C."
+   ],
+   [
+    6.127,
+    "Cut parchment into large sheets, one for each fillet."
+   ],
+   [
+    10.589,
+    "Slice the carrot thinly and rinse the spinach."
+   ],
+   [
+    14.055,
+    "Divide both vegetables between the sheets."
+   ],
+   [
+    17.449,
+    "Pat the salmon dry and place it on the vegetables."
+   ],
+   [
+    20.786,
+    "Season with garlic, pepper, salt, lemon and coriander."
+   ],
+   [
+    25.736,
+    "Fold the paper into packets and crimp the edges shut."
+   ],
+   [
+    29.712,
+    "Bake on a tray for 12 to 15 minutes."
+   ],
+   [
+    33.188,
+    "Open carefully to release the steam and check for 63°C inside."
+   ],
+   [
+    39.184,
+    "Spoon the cooking juices over the fish."
+   ]
+  ],
+  "length": 43.228
+ },
+ "dal": {
+  "cues": [
+   [
+    0.0,
+    "Golden Masoor Dal"
+   ],
+   [
+    3.091,
+    "Rinse the red lentils until the water is clear."
+   ],
+   [
+    6.22,
+    "Put them in a pot with fresh water and turmeric."
+   ],
+   [
+    9.986,
+    "Bring to a boil and skim off the foam."
+   ],
+   [
+    12.824,
+    "Partly cover and simmer for 15 minutes until soft."
+   ],
+   [
+    17.24,
+    "In a dry pan, toast cumin seeds for 30 seconds."
+   ],
+   [
+    21.646,
+    "Add minced ginger and a splash of water."
+   ],
+   [
+    24.935,
+    "Stir chopped tomato and salt into the pan."
+   ],
+   [
+    28.784,
+    "Cook for 4 minutes, then fold into the lentils."
+   ],
+   [
+    33.211,
+    "Whisk the lentils and simmer for 2 minutes."
+   ],
+   [
+    36.154,
+    "Finish with lemon juice and coriander."
+   ]
+  ],
+  "length": 40.546
+ },
+ "poha": {
+  "cues": [
+   [
+    0.0,
+    "Lemon Poha"
+   ],
+   [
+    2.778,
+    "Briefly rinse the thick rice flakes in a sieve."
+   ],
+   [
+    6.255,
+    "Drain and rest for 5 minutes to soften."
+   ],
+   [
+    9.649,
+    "Dry roast peanuts in a pan for 3 minutes."
+   ],
+   [
+    13.068,
+    "Remove them, then toast cumin seeds for 30 seconds."
+   ],
+   [
+    17.565,
+    "Add chopped onion, peas and a splash of water."
+   ],
+   [
+    21.32,
+    "Cover and cook for 4 minutes until tender."
+   ],
+   [
+    25.249,
+    "Fold in the rice flakes, turmeric and salt."
+   ],
+   [
+    28.633,
+    "Sprinkle with water and steam, covered, for 3 minutes."
+   ],
+   [
+    33.176,
+    "Take the pan off the heat and fluff gently."
+   ],
+   [
+    35.968,
+    "Toss with lemon juice, coriander and the toasted peanuts."
+   ]
+  ],
+  "length": 41.858
+ },
+ "lassi": {
+  "cues": [
+   [
+    0.0,
+    "Mango Lassi"
+   ],
+   [
+    2.696,
+    "Rinse and peel a ripe mango."
+   ],
+   [
+    5.116,
+    "Cut the flesh away from the stone."
+   ],
+   [
+    7.826,
+    "Dice the mango, reserving a few pieces."
+   ],
+   [
+    11.21,
+    "Tip the rest into a blender."
+   ],
+   [
+    13.698,
+    "Add plain yogurt, cardamom and chilled water."
+   ],
+   [
+    17.187,
+    "Secure the lid and blend for 30 seconds."
+   ],
+   [
+    20.802,
+    "Check that the texture is smooth and creamy."
+   ],
+   [
+    23.907,
+    "Blend with a little more cold water if needed."
+   ],
+   [
+    27.673,
+    "Pour into chilled glasses."
+   ],
+   [
+    30.093,
+    "Top with the reserved mango and fresh mint."
+   ]
+  ],
+  "length": 34.183
+ },
+ "pilaf": {
+  "cues": [
+   [
+    0.0,
+    "Chicken Pulao"
+   ],
+   [
+    2.836,
+    "Rinse the rice, soak for 10 minutes and drain."
+   ],
+   [
+    6.22,
+    "Cut the chicken into small, even cubes."
+   ],
+   [
+    9.904,
+    "Dry toast cumin and cinnamon for 30 seconds."
+   ],
+   [
+    13.544,
+    "Add sliced onion and a splash of water for 4 minutes."
+   ],
+   [
+    18.145,
+    "Mix in ginger, garlic, turmeric, chicken and salt."
+   ],
+   [
+    22.191,
+    "Stir with a little water for 4 minutes."
+   ],
+   [
+    25.551,
+    "Add the rice and the measured hot water."
+   ],
+   [
+    28.215,
+    "Bring to a boil, cover tightly and cook on low for 15 minutes."
+   ],
+   [
+    33.501,
+    "Check that the chicken reaches 74°C, then rest for 5 minutes."
+   ],
+   [
+    39.567,
+    "Fluff the rice and finish with mint."
+   ]
+  ],
+  "length": 43.46
+ }
+}
